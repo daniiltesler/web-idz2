@@ -1,0 +1,190 @@
+@charset "utf-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px 15px;
+    background-color: #14120e;
+    color: #e8c474;
+    font-family: Consolas, "Courier New", monospace;
+}
+
+.wrapper {
+    max-width: 820px;
+    margin: 0 auto;
+    background-color: #1c1913;
+    border: 1px solid #594318;
+    padding: 22px;
+}
+
+h1 {
+    margin: 0 0 6px;
+    text-align: center;
+    font-size: 24px;
+    color: #f0a500;
+}
+
+.author {
+    margin: 0 0 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #9e8450;
+}
+
+.game-box {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.left-side {
+    width: 260px;
+    text-align: center;
+}
+
+.gallows {
+    display: inline-block;
+    text-align: left;
+    background-color: #12100c;
+    border: 1px solid #473614;
+    margin: 0 auto 10px;
+    padding: 20px 38px;
+    font-size: 20px;
+    line-height: 1.25;
+    color: #f0a500;
+}
+
+.gallows.lose {
+    color: #e05a4f;
+    border-color: #e05a4f;
+}
+
+.mistakes-info {
+    margin: 0;
+    font-size: 15px;
+}
+
+.mistakes-info span {
+    color: #f0a500;
+    font-weight: bold;
+}
+
+.right-side {
+    flex: 1;
+}
+
+.word {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 10px 0 18px;
+    min-height: 44px;
+}
+
+.letter-cell {
+    width: 34px;
+    height: 42px;
+    border-bottom: 2px solid #8a641b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #f0a500;
+}
+
+.letter-cell.missed {
+    color: #e05a4f;
+    border-bottom-color: #e05a4f;
+}
+
+.status {
+    min-height: 22px;
+    margin: 0 0 16px;
+    text-align: center;
+    font-size: 14px;
+    color: #c9ae73;
+}
+
+.status.win {
+    color: #6cd97e;
+}
+
+.status.lose {
+    color: #e05a4f;
+}
+
+.letters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.letter-btn {
+    width: 36px;
+    height: 36px;
+    background-color: #241f15;
+    color: #f0a500;
+    border: 1px solid #6e5118;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.letter-btn:hover {
+    background-color: #f0a500;
+    color: #14120e;
+}
+
+.letter-btn:disabled {
+    cursor: default;
+}
+
+.letter-btn.correct,
+.letter-btn.correct:hover {
+    background-color: #1d3020;
+    border-color: #4f9e5c;
+    color: #6cd97e;
+}
+
+.letter-btn.wrong,
+.letter-btn.wrong:hover {
+    background-color: #181510;
+    border-color: #3b2f18;
+    color: #5e4d2e;
+}
+
+.restart-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 9px 22px;
+    background-color: #f0a500;
+    color: #14120e;
+    border: none;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.restart-btn:hover {
+    background-color: #ffba24;
+}
+
+@media (max-width: 680px) {
+    .game-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .left-side {
+        width: 100%;
+    }
+}

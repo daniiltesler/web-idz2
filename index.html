@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ІДЗ №2 - Гра Шибениця</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Гра "Шибениця"</h1>
+        <p class="author">ІДЗ №2, група КІУКІу-25-1, Теслер Д. О.</p>
+
+        <div class="game-box">
+            <div class="left-side">
+                <pre id="gallows" class="gallows"></pre>
+                <p class="mistakes-info">Помилок: <span id="mistakes">0</span> з 6</p>
+            </div>
+
+            <div class="right-side">
+                <div id="word" class="word"></div>
+                <p id="status" class="status">Оберіть літеру або натисніть її на клавіатурі.</p>
+                <div id="letters" class="letters"></div>
+                <button id="restartBtn" class="restart-btn">Нова гра</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
